@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Solicite a exclusão da sua conta e dos seus dados no Wallmix IA." />
+    <meta name="theme-color" content="#070b1a" />
+    <title>Excluir conta | Wallmix IA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#inicio" aria-label="Wallmix IA — início">
+        <span class="brand-mark" aria-hidden="true">W</span>
+        <span>Wallmix <strong>IA</strong></span>
+      </a>
+      <a class="support-link" href="mailto:loogsoftware@gmail.com">Falar com o suporte</a>
+    </header>
+
+    <main id="inicio">
+      <section class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow">Privacidade e controle</span>
+          <h1>Exclusão da conta Wallmix IA</h1>
+          <p class="lead">
+            Você pode solicitar a exclusão definitiva da sua conta e dos dados associados a ela. Leia as informações abaixo e envie o pedido usando o mesmo e-mail cadastrado no aplicativo.
+          </p>
+          <div class="trust-row" aria-label="Informações importantes">
+            <span><i></i> Solicitação segura</span>
+            <span><i></i> Confirmação por e-mail</span>
+            <span><i></i> Sem cobrança</span>
+          </div>
+        </div>
+
+        <aside class="summary-card" aria-label="Resumo do processo">
+          <div class="summary-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M4 7h16M9 7V4h6v3m-8 0 1 13h8l1-13M10 11v5m4-5v5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h2>O que acontece?</h2>
+          <ol>
+            <li><span>1</span> Você envia a solicitação</li>
+            <li><span>2</span> Confirmamos a titularidade</li>
+            <li><span>3</span> Excluímos a conta e os dados elegíveis</li>
+          </ol>
+        </aside>
+      </section>
+
+      <section class="content-grid" aria-label="Detalhes da exclusão">
+        <article class="info-card">
+          <div class="card-icon cyan" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M5 7h14v12H5V7Zm3-3h8l1 3H7l1-3Zm1 7v4m6-4v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h2>Dados que serão excluídos</h2>
+          <ul>
+            <li>Perfil e informações da conta</li>
+            <li>Favoritos, preferências e histórico</li>
+            <li>Fotos enviadas para processamento</li>
+            <li>Wallpapers gerados vinculados à conta</li>
+            <li>Tokens de acesso e sessões ativas</li>
+          </ul>
+        </article>
+
+        <article class="info-card">
+          <div class="card-icon violet" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Zm0-13v5l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h2>Dados que podem ser mantidos</h2>
+          <p>
+            Alguns registros poderão ser conservados pelo período necessário para cumprir obrigações legais, fiscais, combater fraudes, resolver disputas ou exercer direitos. Esses dados permanecerão protegidos e não serão usados para outras finalidades.
+          </p>
+        </article>
+      </section>
+
+      <section class="request-section" id="solicitar">
+        <div class="request-heading">
+          <span class="eyebrow">Faça sua solicitação</span>
+          <h2>Excluir minha conta</h2>
+          <p>Não envie sua senha, documentos ou dados de cartão. Precisamos apenas do e-mail cadastrado e, opcionalmente, de uma observação.</p>
+        </div>
+
+        <form id="deletion-form" class="deletion-form" novalidate>
+          <div class="field">
+            <label for="email">E-mail cadastrado no Wallmix IA</label>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="seuemail@exemplo.com" required />
+            <span class="field-error" id="email-error" role="alert"></span>
+          </div>
+
+          <div class="field">
+            <label for="reason">Motivo <span>(opcional)</span></label>
+            <select id="reason" name="reason">
+              <option value="Prefiro não informar">Prefiro não informar</option>
+              <option value="Não uso mais o aplicativo">Não uso mais o aplicativo</option>
+              <option value="Preocupação com privacidade">Preocupação com privacidade</option>
+              <option value="Problema com o aplicativo">Problema com o aplicativo</option>
+              <option value="Outro motivo">Outro motivo</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="message">Observação <span>(opcional)</span></label>
+            <textarea id="message" name="message" rows="4" maxlength="500" placeholder="Se desejar, conte algo que possa nos ajudar."></textarea>
+            <small><span id="char-count">0</span>/500</small>
+          </div>
+
+          <label class="confirmation">
+            <input id="confirm" name="confirm" type="checkbox" required />
+            <span>Entendo que a exclusão da conta é definitiva e pode impedir o acesso aos wallpapers, favoritos e demais conteúdos vinculados.</span>
+          </label>
+          <span class="field-error" id="confirm-error" role="alert"></span>
+
+          <button class="primary-button" type="submit">
+            Solicitar exclusão da conta
+          </button>
+
+          <p class="form-note">
+            O pedido será preparado para envio ao suporte. Poderemos solicitar uma confirmação adicional para proteger sua conta.
+          </p>
+        </form>
+      </section>
+
+      <section class="help-section">
+        <div>
+          <h2>Está com dificuldade?</h2>
+          <p>Envie um e-mail usando o mesmo endereço cadastrado no aplicativo.</p>
+        </div>
+        <button class="copy-button" id="copy-email" type="button" data-email="loogsoftware@gmail.com">
+          <span>loogsoftware@gmail.com</span>
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 8V5h11v11h-3M5 8h11v11H5V8Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </section>
+    </main>
+
+    <footer>
+      <div>
+        <strong>Wallmix IA</strong>
+        <span>Responsável: Anderson Mendes de Souza · LoogSoftware</span>
+      </div>
+      <nav aria-label="Links legais">
+        <a href="mailto:loogsoftware@gmail.com?subject=Privacidade%20-%20Wallmix%20IA">Privacidade</a>
+        <a href="mailto:loogsoftware@gmail.com?subject=Suporte%20-%20Wallmix%20IA">Suporte</a>
+      </nav>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="./script.js"></script>
+  </body>
+</html>
